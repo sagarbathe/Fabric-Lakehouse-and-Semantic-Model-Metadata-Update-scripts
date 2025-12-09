@@ -94,7 +94,7 @@ Before using this toolkit, ensure you have:
        b. 'sample_data_catalog.xlsx': Data catalog for the sample tables which is used by the metadata update scripts
        c. `Create lakehouse tables from data catalog.ipynb`: Automatically generates Delta tables in a Fabric Lakehouse based on an Excel data catalog.
 
-NOTE: Currently, the scripts use a hard-coded value for table description (Table: <table_name>). However the scripts can be easily modified to read table descriptions from an excel file and update the lakehouse and semantic model metadata
+****NOTE: Currently, the scripts use a hard-coded value for table description (Table: <table_name>). However the scripts can be easily modified to read table descriptions from an excel file and update the lakehouse and semantic model metadata****
 
 ## 🚀 Getting Started
 
